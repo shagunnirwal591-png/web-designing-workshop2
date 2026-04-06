@@ -1,37 +1,30 @@
-<!DOCTYPE html> 
-<html lang="en"> 
-<head> 
-    <meta charset="UTF-8"> 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Experiment-5</title> 
-    <link rel="stylesheet" href="EXP-5.CSS"> 
-</head> 
-<body> 
-    <div class="container"> 
-        <h1>Enter Employee Details!</h1> 
- 
-        <div class="labels"> 
-        <label for="name">Name</label> 
-<input type="text" id="name" placeholder="Enter Name" required><br><br> 
- 
-<label for="id">Employee ID</label> 
-<input type="number" id="id" placeholder="Enter Employee ID" required><br><br> 
- 
-<label for="salary">Salary</label> 
-<input type="number" id="salary" placeholder="Enter Salary" required><br><br> 
- 
-<label for="department">Department</label> 
-<input type="text" id="department" placeholder="Enter Department" required><br><br> 
-</div> 
- 
-<button onclick="addEmployee()" class="button">Add Employee</button> <br><br> 
- <button onclick="filterSalary()" class="button">Salary > 50,000</button> 
-<button onclick="displayEmployees()" class="button">Display Employee</button> 
-<button onclick="totalSalary()" class="button">Total Salary</button> 
-<button onclick="averageSalary()" class="button">Average Salary</button> <br><br> 
-<button onclick="sortByDepartment()" class="button">Sort by Department</button> 
-</div> 
-<div class="result"></div> 
-<script src="EXP-5.JS"></script> 
-</body> 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exp 5</title>
+    <link rel="stylesheet" href="exp5.css">
+    <script src="exp5.js"></script>
+</head>
+<body>
+    <div class="box">
+        <h1>Employee Management System</h1>
+        <label>Employee Name</label>
+        <input type="text" id="name" placeholder="Enter employee name"><br><br>
+        <label>Employee ID</label>
+        <input type="text" id="id" placeholder="Enter employee ID"><br><br>
+        <label>Salary</label>
+        <input type="number" id="salary" placeholder="Enter salary"><br><br>
+        <label>Department</label>
+        <input type="text" id="dept" placeholder="Enter department"><br><br>
+        <button onclick="addEmployee()">Add Employee</button>
+        <button onclick="displayEmployees()">Display All</button>
+        <button onclick="filterSalary()">Salary > 50000</button>
+        <button onclick="totalSalary()">Total Salary</button>
+        <button onclick="averageSalary()">Average Salary</button>
+        <button onclick="countDepartment()">Count by Department</button>
+        <div id="output"></div>
+    </div>
+</body>
+<br><h1>Name - Shagun <br>Class - CSE 26 <br>Roll no - 2503201001045
+</h1>
 </html>
